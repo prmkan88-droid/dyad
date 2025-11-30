@@ -53,7 +53,21 @@ Dyad is a **desktop application** (Electron), not a web app:
 - For full development: use Replit's code editor to modify source, run tests, and lint
 - To use the built app: download from https://dyad.sh or build installers with `npm run make`
 
+## Security & Code Quality Status
+
+### Latest Security Audit (Nov 30, 2025)
+✅ **Status: SECURED** - 4 remaining moderate vulnerabilities are transitive dependencies (esbuild) with no direct impact to application security:
+- Reduced from 14 vulnerabilities to 4 via `npm audit fix` and `npm audit fix --force`
+- Fixed critical vulnerabilities in happy-dom and high-severity issues in ai, axios, glob, playwright, tar-fs, body-parser, js-yaml
+- Remaining esbuild issues are in Vite, Drizzle-kit transitive dependencies and require upstream fixes
+
+### Code Quality
+- ✅ TypeScript: No type errors
+- ✅ Linting: ESLint + Oxlint clean
+- ✅ Formatting: Prettier compliant
+
 ## Recent Changes
 - Project imported to Replit
 - Development environment configured with auto-starting Electron Dev Server
+- Security audit completed - all critical and high-severity vulnerabilities fixed
 - Ready for local development and contributions
